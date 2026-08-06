@@ -56,6 +56,56 @@ The dashboard provides insights into revenue, orders, customers, products, month
 
 ---
 
+## 💻 SQL Analysis Performed
+
+This project uses SQL to analyze e-commerce sales data and generate business insights.
+
+### SQL Concepts Applied
+- Data Retrieval using SELECT
+- Data Filtering with WHERE
+- Data Sorting using ORDER BY
+- Data Aggregation using GROUP BY
+- Aggregate Functions (SUM, COUNT, AVG)
+- Revenue and Sales Performance Analysis
+- Customer and Product Analysis
+- Category-wise Sales Analysis
+- Business Insight Generation
+- Query Optimization for Reporting
+
+---
+
+## 📊 Excel Analysis
+
+This project uses Microsoft Excel for data preparation and business reporting.
+
+### Excel Features Used
+- Data Cleaning
+- Sorting & Filtering
+- Pivot Tables
+- Pivot Charts
+- Basic Excel Formulas
+- KPI Summary
+- Interactive Excel Dashboard
+
+---
+
+## 📈 Power BI Dashboard
+
+An interactive dashboard was developed in Power BI to visualize business performance.
+
+### Power BI Features Used
+- KPI Cards
+- Clustered Bar Chart
+- Column Chart
+- Pie Chart
+- Slicer (Category Filter)
+- Data Modeling
+- DAX Measures
+- Interactive Dashboard Design
+- Business Insights & Data Visualization
+
+---
+
 ## 👤 Author
 **Indresh Kumar** 
 GitHub: https://github.com/indreshanalytics01
