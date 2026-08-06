@@ -2,6 +2,10 @@
 
 ![Dashboard Preview](https://raw.githubusercontent.com/indreshanalytics01/ecommerce-sales-dashboard/refs/heads/main/Power%20BI%20Sales%20Dashboard.png)
 
+## 📈 Excel Dashboard
+
+![Excel Dashboard](Sales%20Dashboard%20xlsx.png)
+
 ## 📌 Project Overview
 This project is an End-to-End E-Commerce Sales Analysis Dashboard built using SQL, Excel, and Power BI.
 
